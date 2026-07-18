@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Central Shield Ring -->
+    <path
+        android:pathData="M 54,28 A 26,26 0 1,1 53.9,28 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+        
+    <!-- Diagonal Clash Line -->
+    <path
+        android:pathData="M 36,72 L 72,36"
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+
+    <!-- Plus Symbol (Player 1 Blue Side, top-left) -->
+    <path
+        android:pathData="M 42,40 H 48 M 45,37 V 43"
+        android:strokeColor="#2196F3"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+
+    <!-- Multiply Symbol (Player 2 Orange Side, bottom-right) -->
+    <path
+        android:pathData="M 60,66 L 66,60 M 60,60 L 66,66"
+        android:strokeColor="#FF9800"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+</vector>

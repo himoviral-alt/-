@@ -1,0 +1,6 @@
+{
+  "name": "تحدي الرياضيات",
+  "description": "لعبة تنافسية ممتعة في الرياضيات للاعبين على الجهاز نفسه، مناسبة لجميع الأعمار وتدعم مستويات متعددة ومؤقت تفاعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
